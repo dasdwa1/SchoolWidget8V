@@ -1,0 +1,43 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="horizontal" android:padding="12dp"
+    android:background="@drawable/widget_bg">
+    <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+        android:layout_weight="1.25" android:orientation="vertical"
+        android:gravity="center_vertical">
+        <TextView android:id="@+id/day" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="СЕГОДНЯ · 8В"
+            android:textColor="#B9D2EA" android:textSize="10sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/subject" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Алгебра"
+            android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold"
+            android:maxLines="1" android:ellipsize="end" android:layout_marginTop="3dp"/>
+        <TextView android:id="@+id/time" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="08:00 – 08:40"
+            android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/countdown" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Через 10 мин"
+            android:textColor="#F4D58D" android:textSize="11sp" android:layout_marginTop="2dp"/>
+    </LinearLayout>
+    <View android:layout_width="1dp" android:layout_height="match_parent"
+        android:background="#557C9F" android:layout_marginHorizontal="9dp"/>
+    <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+        android:layout_weight="1" android:orientation="vertical" android:gravity="center_vertical">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="ДАЛЬШЕ" android:textColor="#B9D2EA"
+            android:textSize="10sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/next1" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="2 · Биология"
+            android:textColor="#FFFFFF" android:textSize="12sp" android:maxLines="1"
+            android:ellipsize="end" android:layout_marginTop="5dp"/>
+        <TextView android:id="@+id/next2" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="3 · Русский язык"
+            android:textColor="#E1EAF4" android:textSize="12sp" android:maxLines="1"
+            android:ellipsize="end" android:layout_marginTop="4dp"/>
+        <TextView android:id="@+id/next3" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="4 · Литература"
+            android:textColor="#E1EAF4" android:textSize="12sp" android:maxLines="1"
+            android:ellipsize="end" android:layout_marginTop="4dp"/>
+    </LinearLayout>
+</LinearLayout>
